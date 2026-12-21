@@ -1,2 +1,0 @@
-# INTERACTIVE-STORY
-story game
